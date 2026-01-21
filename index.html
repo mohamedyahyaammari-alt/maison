@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maisons à vendre et à louer</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background:#f5f5f5; }
+    header { background:#2c3e50; color:#fff; padding:20px; text-align:center; }
+    nav a { color:#fff; margin:0 10px; text-decoration:none; font-weight:bold; }
+    .container { padding:20px; max-width:1200px; margin:auto; }
+    .cards { display:grid; grid-template-columns: repeat(auto-fit, minmax(250px,1fr)); gap:20px; }
+    .card { background:#fff; border-radius:8px; box-shadow:0 2px 5px rgba(0,0,0,0.1); overflow:hidden; transition: transform 0.3s; }
+    .card:hover { transform: translateY(-5px); }
+    .card img { width:100%; height:200px; object-fit:cover; }
+    .card .content { padding:15px; }
+    .price { color:#27ae60; font-weight:bold; font-size:18px; }
+    footer { background:#2c3e50; color:#fff; text-align:center; padding:20px; margin-top:30px; }
+    h2 { border-bottom:2px solid #2c3e50; padding-bottom:10px; }
+    form { display:flex; flex-direction:column; max-width:500px; margin:auto; }
+    form input, form textarea { margin-bottom:15px; padding:10px; border-radius:5px; border:1px solid #ccc; }
+    form button { background:#2c3e50; color:#fff; padding:10px; border:none; border-radius:5px; cursor:pointer; font-weight:bold; }
+    form button:hover { background:#34495e; }
+    .about { background:#ecf0f1; padding:30px; border-radius:8px; margin-bottom:30px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Maisons à vendre et à louer</h1>
+    <nav>
+      <a href="#accueil">Accueil</a>
+      <a href="#maisons">Maisons</a>
+      <a href="#about">À propos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="container" id="accueil">
+    <div class="about">
+      <h2>Bienvenue sur notre site immobilier</h2>
+      <p>Nous proposons une large sélection de maisons à vendre et à louer. Que vous cherchiez une villa de luxe, une maison familiale ou un appartement moderne, vous trouverez votre bonheur ici.</p>
+      <p>Notre équipe vous accompagne à chaque étape pour que l'achat ou la location se déroule en toute sérénité.</p>
+    </div>
+  </div>
+
+  <div class="container" id="maisons">
+    <h2>Nos maisons</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="https://via.placeholder.com/400x300" alt="Maison 1" />
+        <div class="content">
+          <h3>Maison moderne</h3>
+          <p>3 chambres • 2 salles de bain • Garage</p>
+          <p class="price">120 000 €</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/400x300" alt="Maison 2" />
+        <div class="content">
+          <h3>Maison familiale</h3>
+          <p>4 chambres • Jardin • Terrasse</p>
+          <p class="price">180 000 €</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/400x300" alt="Maison 3" />
+        <div class="content">
+          <h3>Villa de luxe</h3>
+          <p>5 chambres • Piscine • Salle de sport</p>
+          <p class="price">350 000 €</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/400x300" alt="Maison 4" />
+        <div class="content">
+          <h3>Appartement moderne</h3>
+          <p>2 chambres • Balcon • Parking</p>
+          <p class="price">90 000 €</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container" id="about">
+    <h2>À propos de nous</h2>
+    <p>Depuis 10 ans, notre agence immobilière accompagne ses clients dans la recherche de biens de qualité. Nous offrons des conseils personnalisés et un suivi complet pour que vous puissiez trouver la maison de vos rêves.</p>
+    <p>Nous travaillons avec des professionnels de confiance pour vous garantir une transaction sécurisée et rapide.</p>
+  </div>
+
+  <div class="container" id="contact">
+    <h2>Contactez-nous</h2>
+    <form>
+      <input type="text" placeholder="Votre nom" required />
+      <input type="email" placeholder="Votre email" required />
+      <textarea placeholder="Votre message" rows="5" required></textarea>
+      <button type="submit">Envoyer</button>
+    </form>
+    <p>Email : contact@maisons.com</p>
+    <p>Téléphone : +33 6 00 00 00 00</p>
+  </div>
+
+  <footer>
+    <p>© 2026 - Site immobilier. Tous droits réservés.</p>
+  </footer>
+</body>
+</html>
